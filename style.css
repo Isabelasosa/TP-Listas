@@ -1,4 +1,6 @@
 
+
+
 * {
     margin: 0;
     padding: 0;
@@ -6,85 +8,121 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff8ef;
-    color: #49382c;
+    font-family: Georgia, serif;
+    background-color: #f5eee3;
+    color: #514333;
 }
 
+
+
 .filtros {
-    background-color: #a94332;
-    padding: 25px;
+    background-color: #e8d8c2;
+    padding: 30px;
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 15px;
 }
 
 input, select {
-    padding: 12px;
-    border: 1px solid #d8b9a5;
-    border-radius: 8px;
+    padding: 13px;
+    border: 1px solid #cdbb9f;
+    border-radius: 5px;
     font-size: 14px;
+    background-color: #fffdf7;
+    color: #514333;
+    font-family: Georgia, serif;
+}
+
+input:focus, select:focus {
     outline: none;
+    border-color: #9b8565;
 }
 
 #buscador {
-    width: 300px;
+    width: 320px;
 }
 
 select {
-    background-color: white;
     cursor: pointer;
 }
+
 
 .comida-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
-    padding: 35px;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 0 25px;
 }
 
 .card {
-    background-color: white;
-    width: 250px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+
+
+.card {
+    background-color: #fffdf7;
+    width: 260px;
     padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0px 3px 10px #00000015;
-    border: 1px solid #f0dfd1;
+    border-radius: 5px;
+    border: 1px solid #dfd0b8;
+    box-shadow: 3px 4px 8px #78664a20;
 }
 
 .card h2 {
-    color: #a94332;
-    margin-bottom: 12px;
-    font-size: 22px;
+    color: #876747;
+    margin-bottom: 15px;
+    font-size: 23px;
+    font-style: italic;
 }
 
 .card p {
-    margin-bottom: 12px;
-    color: #6d625a;
+    color: #776b58;
+    margin-bottom: 15px;
+    font-size: 15px;
 }
 
 .card span {
-    background-color: #f5dfc8;
-    color: #8c4933;
-    padding: 6px 12px;
-    border-radius: 15px;
+    display: inline-block;
+    background-color: #e8e2ce;
+    color: #74704e;
+    padding: 7px 13px;
+    border-radius: 3px;
     font-size: 13px;
 }
+
+.card ul {
+    margin-top: 18px;
+    padding-left: 20px;
+    color: #6c604f;
+}
+
+.card li {
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+
+
 
 .addFood {
     display: flex;
     justify-content: center;
-    padding: 30px;
-    background-color: #f2e3d5;
+    padding: 40px 20px;
+    background-color: #e8d8c2;
 }
 
 .formulario {
-    background-color: white;
-    width: 400px;
+    background-color: #fffdf7;
+    width: 420px;
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0px 3px 10px #00000015;
+    border-radius: 5px;
+    border: 1px solid #d8c6a9;
+    box-shadow: 3px 4px 10px #78664a20;
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -92,31 +130,38 @@ select {
 
 .formulario h2 {
     text-align: center;
-    color: #a94332;
-    margin-bottom: 10px;
+    color: #876747;
+    margin-bottom: 15px;
+    font-size: 26px;
+    font-style: italic;
 }
 
 .formulario label {
     font-size: 14px;
     font-weight: bold;
+    color: #665541;
 }
 
 .formulario input {
     width: 100%;
 }
 
+
+
+
 button {
-    background-color: #a94332;
+    background-color: #92896a;
     color: white;
     border: none;
     padding: 12px;
-    border-radius: 8px;
+    border-radius: 5px;
     cursor: pointer;
     font-size: 15px;
+    font-family: Georgia, serif;
 }
 
 button:hover {
-    background-color: #813326;
+    background-color: #77704f;
 }
 
 .agregarIngrediente {
@@ -125,16 +170,4 @@ button:hover {
     padding: 8px;
 }
 
-@media (max-width: 600px) {
-    .filtros {
-        flex-direction: column;
-    }
 
-    #buscador {
-        width: 100%;
-    }
-
-    .formulario {
-        width: 100%;
-    }
-}
